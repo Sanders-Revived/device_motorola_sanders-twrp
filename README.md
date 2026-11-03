@@ -1,4 +1,4 @@
-TWRP device tree for Moto G5S Plus (sanders)
+OrangeFox device tree for Moto G5S Plus (sanders)
 ==================================
 ## Device specifications
 
@@ -18,13 +18,10 @@ Camera  | Dual 13 MP, f/2.0, autofocus, dual-LED (dual tone) flash
 
 ![Moto G5S Plus](https://files.catbox.moe/shi6rw.png "Moto G5S Plus")
 
-### Kernel Source
-
-See /prebuilt/README.md
-
 ### How to compile
 
 ```sh
 . build/envsetup.sh
 lunch twrp_sanders-eng
 mka recoveryimage
+```
