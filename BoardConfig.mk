@@ -83,6 +83,9 @@ BOARD_RAMDISK_USE_XZ := true
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
+# Metadata (kpan repurposed as /metadata; the 4.9 kernel does not use it)
+BOARD_USES_METADATA_PARTITION := true
+
 # Hack: prevent anti rollback
 PLATFORM_SECURITY_PATCH := 2099-12-31
 VENDOR_SECURITY_PATCH := 2099-12-31
