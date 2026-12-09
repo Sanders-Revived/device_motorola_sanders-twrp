@@ -1,11 +1,11 @@
 #!/system/bin/sh
 #
-# Reformat /metadata (kpan) after Format Data.
+# Reformat /metadata after Format Data.
 # On sanders, /data is unencrypted (no keydirectory= flag), so stock TWRP's
 # Format_Data() does not wipe /metadata automatically.
 #
 
-META_DEV="/dev/block/bootdevice/by-name/kpan"
+META_DEV="/dev/block/bootdevice/by-name/metadata"
 
 if [ -b "$META_DEV" ]; then
     umount /metadata 2>/dev/null || true
