@@ -54,6 +54,8 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export FOX_RECOVERY_BOOT_PARTITION="/dev/block/bootdevice/by-name/boot"
 	export FOX_RECOVERY_SYSTEM_PARTITION="/dev/block/mapper/system"
 	export FOX_RECOVERY_VENDOR_PARTITION="/dev/block/mapper/vendor"
+	# Wipe /metadata alongside /data on Format Data
+	export OF_WIPE_METADATA_AFTER_DATAFORMAT=1
 
 	# Settings and backup defaults
 	export FOX_USE_DATA_RECOVERY_FOR_SETTINGS=1

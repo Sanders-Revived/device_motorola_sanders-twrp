@@ -83,6 +83,12 @@ BOARD_RAMDISK_USE_LZMA := true
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
+# Metadata
+BOARD_USES_METADATA_PARTITION := true
+# Required by OrangeFox's OF_WIPE_METADATA_AFTER_DATAFORMAT gate.
+# This only enables the metadata wipe path; crypto is still not built in.
+TW_INCLUDE_FBE_METADATA_DECRYPT := true
+
 # Hack: prevent anti rollback
 PLATFORM_SECURITY_PATCH := 2099-12-31
 VENDOR_SECURITY_PATCH := 2099-12-31
